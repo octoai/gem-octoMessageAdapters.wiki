@@ -6,3 +6,4 @@ ADAPTER_ID | Name
 3 | Mongo DB
 4 | HBase
 5 | GA 
+6 | HBase 
